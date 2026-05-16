@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Ofertas - AutoGomes</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0a0e1a, #0d1b2a, #1a2744);
+            font-family: 'Segoe UI', sans-serif;
+            color: #fff;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            background: rgba(0,0,0,0.3);
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+        .logo { font-size: 1.5rem; font-weight: 800; letter-spacing: -1px; }
+        .logo span { color: #f0a500; }
+        .nav-links { display: flex; gap: 8px; flex-wrap: wrap; }
+        .nav-links a {
+            padding: 8px 18px;
+            border-radius: 20px;
+            border: 1px solid rgba(255,255,255,0.12);
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            font-size: 0.85rem;
+            transition: all 0.2s;
+        }
+        .nav-links a:hover { background: rgba(255,255,255,0.1); color: #fff; }
+        .page-header {
+            text-align: center;
+            padding: 60px 20px 40px;
+        }
+        .badge {
+            display: inline-block;
+            padding: 6px 18px;
+            border-radius: 20px;
+            background: rgba(240,165,0,0.15);
+            border: 1px solid rgba(240,165,0,0.3);
+            color: #f0a500;
+            font-size: 0.75rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 16px;
+        }
+        h1 { font-size: 2.5rem; font-weight: 800; letter-spacing: -1px; margin-bottom: 8px; }
+        .page-sub { color: rgba(255,255,255,0.45); font-size: 0.95rem; }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+            padding: 0 40px 80px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        .card {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: 20px;
+            padding: 28px;
+            transition: all 0.2s;
+        }
+        .card:hover { background: rgba(255,255,255,0.08); transform: translateY(-4px); }
+        .desconto-badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 20px;
+            background: rgba(240,165,0,0.15);
+            border: 1px solid rgba(240,165,0,0.3);
+            color: #f0a500;
+            font-size: 0.75rem;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+        .car-icon { font-size: 3rem; margin-bottom: 12px; }
+        .car-nome { font-size: 1.2rem; font-weight: 700; margin-bottom: 4px; }
+        .car-info { color: rgba(255,255,255,0.45); font-size: 0.82rem; margin-bottom: 20px; }
+        .preco-original {
+            color: rgba(255,255,255,0.3);
+            font-size: 0.85rem;
+            text-decoration: line-through;
+            margin-bottom: 4px;
+        }
+        .preco-oferta {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: #f0a500;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">Auto<span>Gomes</span></div>
+        <div class="nav-links">
+            <a href="/">Início</a>
+            <a href="/quemsou">Quem Somos</a>
+            <a href="/ofertas">Ofertas</a>
+            <a href="/novos">Novos</a>
+            <a href="/seminovos">Seminovos</a>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <div class="badge">🏷️ Promoções</div>
+        <h1>Ofertas Especiais</h1>
+        <p class="page-sub">Veículos selecionados com descontos exclusivos</p>
+    </div>
+
+    <div class="grid" id="grid"></div>
+
+    <script>
+        const dados = __DADOS__;
+        const grid = document.getElementById('grid');
+
+        dados.forEach(v => {
+            grid.innerHTML += `
+                <div class="card">
+                    <div class="desconto-badge">🔥 ${v.desconto}% OFF</div>
+                    <div class="car-icon">🚗</div>
+                    <div class="car-nome">${v.nome}</div>
+                    <div class="car-info">${v.ano} · ${v.cor} · ${v.km.toLocaleString('pt-BR')} km</div>
+                    <div class="preco-original">R$ ${v.preco_original.toLocaleString('pt-BR')}</div>
+                    <div class="preco-oferta">R$ ${v.preco_oferta.toLocaleString('pt-BR')}</div>
+                </div>
+            `;
+        });
+    </script>
+</body>
+</html>

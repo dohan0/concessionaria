@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoGomes - Concessionária</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0a0e1a, #0d1b2a, #1a2744);
+            font-family: 'Segoe UI', sans-serif;
+            color: #fff;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            background: rgba(0, 0, 0, 0.3);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            letter-spacing: -1px;
+        }
+
+        .logo span {
+            color: #f0a500;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .nav-links a {
+            padding: 8px 18px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            font-size: 0.85rem;
+            transition: all 0.2s;
+        }
+
+        .nav-links a:hover {
+            background: rgba(255, 255, 255, 0.1);
+            color: #fff;
+        }
+
+        .hero {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 6px 18px;
+            border-radius: 20px;
+            background: rgba(240, 165, 0, 0.15);
+            border: rgba(240, 165, 0, 0.3);
+            color: #f0a500;
+            font-size: 0.78rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 24px;
+        }
+
+        h1 {
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            font-weight: 800;
+            line-height: 1.1;
+            letter-spacing: -2px;
+            margin-bottom: 20px;
+        }
+
+        h1 span {
+            color: #f0a500;
+        }
+
+        .subtitle {
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 1.1rem;
+            max-width: 500px;
+            line-height: 1.7;
+            margin-bottom: 48px;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .btn {
+            padding: 14px 32px;
+            border-radius: 10px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            text-decoration: none;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            transition: all 0.2s;
+        }
+
+        .btn-primary {
+            background: linear-gradient(90deg, #f0a500, #e07b00);
+            color: #000;
+        }
+
+        .btn-primary:hover {
+            filter: brightness(1.1);
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .btn-outline:hover {
+            background: rgba(255, 255, 255, 0.08);
+            color: #fff;
+        }
+
+        .cards-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 0 40px 80px;
+            max-width: 1110px;
+            margin: 0 auto;
+        }
+
+        .info-card {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            padding: 28px 24px;
+            text-align: center;
+            transition: all 0.2s;
+        }
+
+        .info-card:hover {
+            background: rgba(255, 255, 255, 0.7);
+            transform: translate(-4px);
+        }
+
+        .info-icon {
+            font-size: 2.5rem;
+            margin-bottom: 12px;
+        }
+
+        .info-card h3 {
+            font-size: 1rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .info-card p {
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.85rem;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">Auto<span>Gomes</span></div>
+        <div class="nav-links">
+            <a href="/">Início</a>
+            <a href="/quemsou">Quem Somos</a>
+            <a href="/ofertas">Ofertas</a>
+            <a href="/novos">Novos</a>
+            <a href="/seminovos">Seminovos</a>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <div class="badge">Bem-vindo á AutoGomes</div>
+        <h1>O carro dos seus <span>sonhos</span> está aqui</h1>
+        <p class="subtitle">Veículos novos, seminovos e ofertas imperdíveis. Qualidade e transparência em cada
+            negociação.</p>
+        <div class="btn-group">
+            <a href="/ofertas" class="btn btn-primary">Ver Ofertas</a>
+            <a href="/novos" class="btn btn-outline">Veículos Novos</a>
+        </div>
+    </div>
+
+    <div class="cards-section">
+        <div class="info-card">
+            <div class="info-icon">🏷️</div>
+            <h3>Ofertas Especiais</h3>
+            <p>Veículos selecionados com descontos exclusivos por tempo limitado.</p>
+        </div>
+        <div class="info-card">
+            <div class="info-icon">🚘</div>
+            <h3>Veículos Zero KM</h3>
+            <p>Os lançamentos mais recentes do mercado com garantia de fábrica.</p>
+        </div>
+        <div class="info-card">
+            <div class="info-icon">🔍</div>
+            <h3>Seminovos Revisados</h3>
+            <p>Carros usados com inspeção completa e procedência garantida.</p>
+        </div>
+        <div class="info-card">
+            <div class="info-icon">📋</div>
+            <h3>Financiamento Fácil</h3>
+            <p>As melhores taxas do mercado com aprovação rápida e sem burocracia.</p>
+        </div>
+    </div>
+</body>
+
+</html>

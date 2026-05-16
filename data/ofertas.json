@@ -1,0 +1,8 @@
+[
+    { "id": 1, "nome": "Toyota Corolla", "ano": 2022, "preco_original": 145000, "preco_oferta": 129900, "desconto": 10, "cor": "Prata", "km": 32000 },
+    { "id": 2, "nome": "Honda Civic", "ano": 2021, "preco_original": 138000, "preco_oferta": 119900, "desconto": 13, "cor": "Preto", "km": 41000 },
+    { "id": 3, "nome": "Jeep Compass", "ano": 2022, "preco_original": 198000, "preco_oferta": 179900, "desconto": 9, "cor": "Branco", "km": 28000 },
+    { "id": 4, "nome": "VW Polo", "ano": 2023, "preco_original": 98000, "preco_oferta": 89900, "desconto": 8, "cor": "Vermelho", "km": 15000 },
+    { "id": 5, "nome": "Hyundai HB20", "ano": 2022, "preco_original": 82000, "preco_oferta": 74900, "desconto": 9, "cor": "Azul", "km": 22000 },
+    { "id": 6, "nome": "Chevrolet Onix", "ano": 2023, "preco_original": 89000, "preco_oferta": 79900, "desconto": 10, "cor": "Cinza", "km": 18000 }
+]

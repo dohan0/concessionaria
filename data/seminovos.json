@@ -1,0 +1,8 @@
+[
+    { "id": 1, "nome": "Toyota Corolla", "ano": 2020, "preco": 112900, "km": 58000, "positivos": ["Confiabilidade alta", "Baixo custo de manutenção", "Bom valor de revenda"], "negativos": ["Acabamento interno simples", "Consumo médio"] },
+    { "id": 2, "nome": "Honda Civic", "ano": 2019, "preco": 104900, "km": 72000, "positivos": ["Motor eficiente", "Design esportivo", "Bom espaço interno"], "negativos": ["Peças de reposição mais caras", "Suspensão um pouco rígida"] },
+    { "id": 3, "nome": "Jeep Compass", "ano": 2020, "preco": 158900, "km": 49000, "positivos": ["Visual imponente", "Tração 4x4 disponível", "Interior bem equipado"], "negativos": ["Consumo elevado", "Manutenção cara"] },
+    { "id": 4, "nome": "VW Polo", "ano": 2021, "preco": 79900, "km": 38000, "positivos": ["Econômico", "Fácil de estacionar", "Boa dirigibilidade"], "negativos": ["Porta-malas pequeno", "Sem opção 4x4"] },
+    { "id": 5, "nome": "Hyundai HB20", "ano": 2021, "preco": 68900, "km": 31000, "positivos": ["Ótima garantia de fábrica", "Econômico", "Confortável para cidade"], "negativos": ["Desempenho limitado em estradas", "Central multimídia básica"] },
+    { "id": 6, "nome": "Ford Bronco Sport", "ano": 2021, "preco": 178900, "km": 44000, "positivos": ["Visual único", "Capacidade off-road", "Espaço generoso"], "negativos": ["Consumo alto", "Poucas concessionárias Ford"] }
+]
